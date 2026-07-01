@@ -22,7 +22,7 @@ Validators send COBOL code snippets. Miners analyze them using any LLM API and r
 ### Install
 
 ```bash
-git clone https://github.com/jirehitconsulting/jireh-subnet
+git clone https://github.com/kevinwinstonjireh/jireh-subnet
 cd jireh-subnet
 pip install bittensor groq python-dotenv torch
 cp .env.example .env
